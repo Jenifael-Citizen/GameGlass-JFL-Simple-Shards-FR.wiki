@@ -5,7 +5,7 @@
 * 1 Hotas (Logitech/Thrustmaster/autres marques)
 * 2 Tablettes: 1 Tablette "Simple Pilot" + 1 Tablette "Simple Weapons And Tools"
 
-### Recommandation Pro: :slight_smile:
+### Recommandation Pro: :slightly_smiling_face:
 * 1 Joystick (Logitech/Thrustmaster)
 * 1 Hotas (Logitech/Thrustmaster)
 * 1 Palonnier (Logitech/Thrustmaster)
