@@ -1,6 +1,6 @@
 ## Pour l'utilisation de mes Shards, il est recommandé d'avoir:
 
-### Recommandation Minimum: :frowning:
+### Recommandation Minimum: :upside_down_face:
 * 1 Joystick (Logitech/Thrustmaster/autres marques)
 * 1 Hotas (Logitech/Thrustmaster/autres marques)
 * 2 Tablettes: 1 Tablette "Simple Pilot" + 1 Tablette "Simple Weapons And Tools"
