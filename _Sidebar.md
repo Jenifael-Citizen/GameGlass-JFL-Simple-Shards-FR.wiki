@@ -1,2 +1,2 @@
 # [JFL Simple Shards Helper](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/JFL-Simple-Shards-Helper)
-## * [Recommandations Setup](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/Recommandations-Setup)
+## 1. [Recommandations Setup](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/Recommandations-Setup)
