@@ -1,7 +1,7 @@
 # **Bienvenu sur le Wiki JFL Simple Shards pour GameGlass!!**
 ***
 
-> Tous le monde adore avoir les choses à son image, c'est pk j'ai créé mes Shards où un simple logo peu tous changer :wink:
+> Tous le monde adore avoir les choses à son image, c'est pourquoi j'ai créé mes Shards où un simple logo peu tous changer :wink:
 > J'ai voulu partager avec vous mes créations, qui reste simple mais tous de même utile :smiley:
 ***
 
