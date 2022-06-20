@@ -9,7 +9,7 @@
 > Ideal setups to go with: [Recommendations](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/Recommendations-Setup)
 
 ### Once the Shards have been added to your library, it is important to check the connection between them!!
-> Here's how: Connecting Shards
+> Here's how: [Connecting Shards](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/Shard-Connections)
 
 ### You can "personalize" Shards by adding your own logo :smiley:
 > The procedure for adding your logo can be found here: Adding Logo
