@@ -2,5 +2,5 @@
 ### Pour continuer en français: [Wiki Français](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/JFL-Simple-Shards-Aide-FR)
 ***
 
-## Welcome to the GameGlass-JFL-Simple-Shards wiki!
+## Welcome to the GameGlass-JFL-Simple-Shards wiki!!
 ### To continue in English
