@@ -6,7 +6,7 @@
 ***
 
 ### Les Shards "JFL Simple" sont conçu afin de fonctionner ensembles!! 
-> Les setups idéals pour aller avec: Recommandations
+> Les setups idéals pour aller avec: [Recommandations](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/Recommandations-Setup)
 
 ### Une fois les Shards ajoutés à votre bibliothéque, il est important de vérifier la connexion entre ceux-ci!!
 > Voici comment faire: Connexion Shards
