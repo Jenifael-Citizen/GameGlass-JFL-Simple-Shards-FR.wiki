@@ -1,3 +1,0 @@
-## Wiki Français: 
-
-## English Wiki: 
