@@ -9,10 +9,10 @@
 * 1 Joystick (Logitech/Thrustmaster)
 * 1 Hotas (Logitech/Thrustmaster)
 * 1 rudder (Logitech/Thrustmaster)
-* 3 Tablets: 1 Tablet "Simple Pilot" + 1 Tablet "Simple Weapons And Tools" + 1 Tablet "Simple Management"
+* 3 Tablets: 1 Tablet "Simple Pilot" + 1 Tablet "Simple Weapons And Tools" + 1 Tablet "Simple Gestion"
 
 ### Master Recommendation: :grin:
 * 1 Joystick (VIRPIL)
 * 1 Hotas (VIRPIL)
-* 1 beam (VIRPIL)
-* 3 Tablets: 1 Tablet "Simple Pilot" + 1 Tablet "Simple Weapons And Tools" + 1 Tablet "Simple Management"
+* 1 rudder (VIRPIL)
+* 3 Tablets: 1 Tablet "Simple Pilot" + 1 Tablet "Simple Weapons And Tools" + 1 Tablet "Simple Gestion"
