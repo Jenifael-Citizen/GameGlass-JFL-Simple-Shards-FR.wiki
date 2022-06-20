@@ -5,6 +5,20 @@
 > J'ai voulu partager avec vous mes créations, qui reste simple mais tous de même utile :smiley:
 ***
 
+## Liste complète de mes Shards:
+### *Simple Pilot*
+> * JFL Simple Pilot Vehicule
+> * JFL Simple Pilot Vessel
+
+### *Simple Weapons And Tools*
+> * JFL Simple Weapons And Tools
+
+### *Simple Gestion*
+> * JFL Simple Gestion Camera
+> * JFL Simple Gestion Social
+***
+
+## Informations sur mes Shards:
 ### Les Shards "JFL Simple" sont conçu afin de fonctionner ensembles!! 
 > Les setups idéals pour aller avec: [Recommandations](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/Recommandations-Setup)
 
