@@ -7,3 +7,4 @@
 
 # [JFL Simple Shards Help EN](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/JFL-Simple-Shards-Help-EN)
 ## > [1. Setup Recommendations](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/Setup-Recommendations)
+## > [2. Shard Connections](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/Shard-Connections)
