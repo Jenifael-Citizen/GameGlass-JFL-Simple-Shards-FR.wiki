@@ -6,6 +6,11 @@
 > ## [3. Ajout de Votre Logo](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/Ajout-de-Votre-Logo)
 > > ### [A. URL Logo]()
 > ## [4. Keybind des Shards](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/Keybind-des-Shards)
+> > ### [A. ]()
+> > ### [B. ]()
+> > ### [C. ]()
+> > ### [D. ]()
+> > ### [E. ]()
 ***
 
 # [JFL Simple Shards Help EN](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/JFL-Simple-Shards-Help-EN)
@@ -14,3 +19,8 @@
 > ## [3. Adding Your Logo](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/Adding-Your-Logo)
 > > ### [A. Logo URL]()
 > ## [4. Shards Keybind](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/Shards-Keybind)
+> > ### [A. ]()
+> > ### [B. ]()
+> > ### [C. ]()
+> > ### [D. ]()
+> > ### [E. ]()
