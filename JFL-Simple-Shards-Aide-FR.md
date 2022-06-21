@@ -26,4 +26,4 @@
 > Voici comment faire: [Connexion Shards](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/Connexions-des-Shards)
 
 ### Vous pouvez "personnaliser" les Shards en ajoutant votre propre logo :smiley:
-> La marche à suivre, pour ajouter votre logo, se trouve ici: Ajout Logo
+> La marche à suivre, pour ajouter votre logo, se trouve ici: [Ajout Logo](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/Ajout-de-Votre-Logo)
