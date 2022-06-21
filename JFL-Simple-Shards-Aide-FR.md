@@ -29,7 +29,7 @@
 > La marche à suivre, pour ajouter votre logo, se trouve ici: [Ajout Logo](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/Ajout-de-Votre-Logo)
 ***
 
-## Keybind des Shards "JFL Simple"
+## Keybind des Shards "JFL Simple":
 
 ### *Simple Pilot*
 > * JFL Simple Pilot Vehicule
