@@ -12,5 +12,5 @@
 ## > [1. Setup Recommendations](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/Setup-Recommendations)
 ## > [2. Shard Connections](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/Shard-Connections)
 ## > [3. Adding Your Logo](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/Adding-Your-Logo)
-### > > [A. Logo URL]()
+### > > > [A. Logo URL]()
 ## > [4. ]()
