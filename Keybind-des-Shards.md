@@ -1,6 +1,7 @@
 ## Dans cette sections, vous trouverez la configuration du "keybind" entre mes Shards et Star Citizen
 ***
-
+Attention, les touches sont configurés selon un clavier ***Azerty***
+***
 > * ### *JFL Simple Pilot Vehicule*
 > * ### *JFL Simple Pilot Vessel*
 ***
