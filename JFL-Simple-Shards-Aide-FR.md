@@ -27,3 +27,17 @@
 
 ### Vous pouvez "personnaliser" les Shards en ajoutant votre propre logo :smiley:
 > La marche à suivre, pour ajouter votre logo, se trouve ici: [Ajout Logo](https://github.com/Jenifael-Citizen/GameGlass-JFL-Simple-Shards/wiki/Ajout-de-Votre-Logo)
+***
+
+## Keybind des Shards "JFL Simple"
+
+### *Simple Pilot*
+> * JFL Simple Pilot Vehicule
+> * JFL Simple Pilot Vessel
+
+### *Simple Weapons And Tools*
+> * JFL Simple Weapons And Tools
+
+### *Simple Gestion*
+> * JFL Simple Gestion Camera
+> * JFL Simple Gestion Social
