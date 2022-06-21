@@ -2,9 +2,8 @@
 
 To do this, nothing could be simpler, or almost XD
 
-> You need a logo in the formats **160x68 pixels**!!
-
-> Create a link (URL) for this logo. If you don't know how, click here.
+> * You need a logo in the formats **160x68 pixels**!!
+> * Create a link (URL) for this logo. If you don't know how, click here.
 
 Once all that is ready, open the "JFL Simple" Shard of your choice
 
